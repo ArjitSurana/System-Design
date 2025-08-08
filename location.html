@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    padding-top: 70px; 
+}
+
+.heading p {
+    color: rgb(0, 0, 0);
+    font-size: 50px;    
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    transition: transform 0.5s ease;
+    flex-wrap: wrap; 
+    justify-content: center; 
+}
+
+.card {
+    width: 100%; 
+    max-width: 300px; 
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0.3,0.3,0.3,0.3);
+    height: 500px;
+    flex: 1 1 auto; 
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 10px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.card-location {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.top-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(18, 32, 76);
+    padding: 10px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 150px; 
+    height: auto;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px; 
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', sans-serif;
+    padding-right: 80px;
+}
+
+.navbar a:hover {
+    color: #ddd; 
+}
+
+footer {
+    background-color: #181010;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.footer-column {
+    text-align: left;
+    color: rgb(163, 163, 163);
+}
+
+.footer-column h3 {
+    color: rgb(163, 163, 163);
+}
+
+.footer-column a {
+    color: rgb(163, 163, 163);
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #2d2d2d;
+    padding: 2px;
+    text-align: center;
+    color: #d5d5d5;
+}
+
+h3 {
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+p {
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: large;
+}
+
+hr {
+    background-color: rgb(18, 32, 76);
+}
+
+.slider-button {
+    background-color: rgb(18, 32, 76);
+    color: white;
+    border: none;
+    padding: 11px;
+    cursor: pointer;
+    border-radius: 5px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    height: 80px;
+}
+
+.left-button {
+    left: 10px;
+}
+
+.right-button {
+    right: 10px;
+}
+footer {
+    background-color: #181010;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+
+.footer-column {
+    text-align: left;
+    color: rgb(163, 163, 163);
+}
+
+.footer-column h2 {
+    color: rgb(163, 163, 163);
+}
+
+.footer-column a {
+    color: rgb(163, 163, 163);
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #2d2d2d;
+    padding: 10px;
+    text-align: center;
+    color: #d5d5d5;
+}
+
+
+
+@media (max-width: 768px) {
+    .heading p {
+        font-size: 35px;
+    }
+
+    .navbar a {
+        font-size: 16px;
+        padding-right: 20px;
+    }
+
+    .top-container {
+        padding: 10px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .card img {
+        height: auto;
+    }
+
+    .slider-button {
+        height: 50px;
+        width: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading p {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding-right: 10px;
+    }
+
+    .footer-container {
+        text-align: left;
+    }
+}
+
+</style>
+
+</style>
+</head>
+<body>
+    <div class="top-container">
+        <div class="logo">
+            <img src="Screenshot_2024-08-31_150406-removebg-preview.png" alt="Logo">
+        </div>
+        <nav class="navbar">
+            <a href="mainpage.html"><strong>Home</strong></a>
+            <a href="location.html"><strong>Location</strong></a>
+            <a href="Package.html"><strong>Packages</strong></a>
+            <a href="about.html"><strong>About Us</strong></a>
+        </nav>
+    </div>
+
+
+    <div class="heading">
+        <p>Explore Locations</p>
+    </div>
+
+    <div class="container">
+        <div class="card-container" id="cardContainer">
+            <div class="card"><img src="img/salar.jpg" alt="India"><div class="card-content"><h3 class="card-title">Salar de Uyuni</h3><p class="card-location">BOLOVIA</p></div></div>
+            <div class="card"><img src="img/cinque.jpg" alt="India"><div class="card-content"><h3 class="card-title">Cinque</h3><p class="card-location">ITALY</p></div></div>
+            <div class="card"><img src="img/pamu.jpg" alt="Location 3"><div class="card-content"><h3 class="card-title">Pamukkule</h3><p class="card-location">TURKEY</p></div></div>
+            <div class="card"><img src="img/OIsantorini.jpg" alt="Location 4"><div class="card-content"><h3 class="card-title">Santorini</h3><p class="card-location">GREECE</p></div></div>
+            <div class="card"><img src="img/veince.jpg" alt="Location 5"><div class="card-content"><h3 class="card-title">Veince</h3><p class="card-location">ITALY</p></div></div>
+            <div class="card"><img src="img/petra.png" alt="Location 5"><div class="card-content"><h3 class="card-title">Petra</h3><p class="card-location">JORDAN</p></div></div>
+            
+            <div class="card"><img src="img/morrocco.jpg" alt="Location 5"><div class="card-content"><h3 class="card-title">Morocco</h3><p class="card-location">AFRICA</p></div></div>
+            <div class="card"><img src="img/cupadacia.jpg" alt="Location 5"><div class="card-content"><h3 class="card-title">Petra</h3><p class="card-location">TURKEY</p></div></div>
+            <div class="card"><img src="img/huan.jpg" alt="Location 5"><div class="card-content"><h3 class="card-title">Huanglong</h3><p class="card-location">CHINA</p></div></div>
+        </div>
+        <button class="slider-button left-button" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="slider-button right-button" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+    <br><br><br>
+
+
+      </div>
+    </div>
+  </div>
+</div><br><br><br>
+
+<hr size="5px">
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h2>About Us:</h2>
+            <p>Mr. Travels</p>
+            <p>Contact Us: +91 94655 14989</p>
+        </div>
+        <div class="footer-column">
+            <h2>Visit Us:</h2>
+            <p>Industrial Area Sector 51</p>
+            <p>Gandhi Nagar, New Delhi, India</p>
+        </div>
+        <div class="footer-column">
+            <p>@ISAA Certified</p>
+            <p>Copyright © 2024 Mr. Travels</p>
+            <a href="#">Privacy Policy</a><br>
+            <a href="#">Help</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 Travel & Tours. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+<script>
+    let cardContainer = document.getElementById('cardContainer');
+    let cardWidth = document.querySelector('.card').offsetWidth;
+    let cardCount = document.querySelectorAll('.card').length;
+    let currentSlide = 0;
+
+    function moveSlide(direction) {
+        currentSlide += direction;
+        if (currentSlide < 0) {
+            currentSlide = 0;
+        } else if (currentSlide > cardCount - 1) {
+            currentSlide = cardCount - 1;
+        }
+        cardContainer.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+    }
+</script>
+</html>
